@@ -1,0 +1,16 @@
+# Course documents contain names and student numbers; they are submitted separately
+docs/
+
+# Created again automatically by the code
+data/creditcard.csv
+outputs/*.pkl
+__pycache__/
+*.pyc
+
+# Local files
+.venv/
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.streamlit/secrets.toml
